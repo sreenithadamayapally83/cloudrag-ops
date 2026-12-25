@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-25T13:31:30.956478+00:00", "question": "How long must customer transaction logs be retained, and how should PII be handled?", "access_role": "analyst", "doc_id": "all", "top_k": 3, "top_score": 0.0, "grounded": false, "tokens_used": 0, "llm_latency_ms": 0.0, "total_latency_ms": 611.39}
