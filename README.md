@@ -1,5 +1,6 @@
 # CloudRAG-Ops
 
+[![CloudRAG-Ops CI](https://github.com/sreenithadamayapally83/cloudrag-ops/actions/workflows/ci.yml/badge.svg)](https://github.com/sreenithadamayapally83/cloudrag-ops/actions/workflows/ci.yml)
 **Serverless Enterprise RAG & Document Intelligence Platform on Google Cloud**
 
 CloudRAG-Ops is a containerized FastAPI service that ingests enterprise documents (PDF, Markdown, TXT), generates semantic embeddings with **Gemini**, stores chunked vectors and role-based metadata in **Cloud Firestore (NoSQL)**, serves strictly grounded answers with inline page citations, and logs query telemetry (`latency_ms`, `tokens_used`, `top_score`, `grounded`) to **BigQuery**.
